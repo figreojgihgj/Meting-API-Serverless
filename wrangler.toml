@@ -1,4 +1,4 @@
-name = "meting-api-serverless"
+name = "meting"
 main = "src/index.js"
 compatibility_date = "2025-11-21"
 workers_dev = true
